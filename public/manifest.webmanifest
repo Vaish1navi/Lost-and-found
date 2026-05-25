@@ -1,0 +1,16 @@
+{
+    "name": "FindIt - Lost & Found Platform",
+    "short_name": "FindIt",
+    "description": "Community-powered lost and found reports, matching, chat, and safe recovery workflows.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f8fafc",
+    "theme_color": "#2563eb",
+    "icons": [
+        {
+            "src": "/favicon.ico",
+            "sizes": "48x48",
+            "type": "image/x-icon"
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    }
+}
+
+@layer components {
+    .findit-reveal {
+        animation: findit-reveal 700ms ease-out both;
+    }
+
+    .findit-float {
+        animation: findit-reveal 800ms ease-out both, findit-float 5s ease-in-out 900ms infinite;
+    }
+}
+
+@keyframes findit-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes findit-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
